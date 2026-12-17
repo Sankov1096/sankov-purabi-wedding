@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#350d20">
+<title>Sankov & Purabi | Wedding Celebration</title>
+<style>
+:root{--wine:#3a0d22;--red:#9e173c;--gold:#f6d58a;--cream:#fff4df;--pink:#f8c9cf}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at top,#681a3a 0,#250817 65%,#14040d 100%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.55;background-image:radial-gradient(#ffe7a5 1px,transparent 1.5px),radial-gradient(#fff 1px,transparent 1.5px);background-size:83px 83px,137px 137px;background-position:0 0,30px 45px;animation:sparkle 7s linear infinite;z-index:0}
+@keyframes sparkle{50%{opacity:.8;transform:translateY(-8px)}}
+main{position:relative;z-index:1;max-width:900px;margin:auto;padding:18px}
+.hero{min-height:95vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;padding:55px 20px;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:12px;border:1px solid #e9c778;border-radius:48% 48% 18px 18px;box-shadow:0 0 35px #e4a94b33,inset 0 0 35px #e4a94b22}
+.hero-inner{max-width:650px}
+.eyebrow{letter-spacing:5px;text-transform:uppercase;color:#f7d99c;font-size:12px}
+h1{font-size:clamp(3.4rem,11vw,7rem);line-height:.9;margin:25px 0;color:#ffe4a8;text-shadow:0 0 12px #f5b65b88,0 5px 0 #63152f;font-weight:normal}
+.amp{font-style:italic;color:#ffb8c8;font-size:.65em}
+.hero p{font-size:clamp(1rem,3vw,1.4rem);letter-spacing:2px}
+.date-pill{display:inline-block;margin:20px auto;padding:12px 25px;border:1px solid var(--gold);border-radius:30px;color:var(--gold);letter-spacing:2px}
+.btn{display:inline-block;margin:8px;padding:13px 20px;border-radius:28px;background:linear-gradient(120deg,#e5b96d,#fff0bc,#d69a43);color:#390c20;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold;font-size:14px;box-shadow:0 0 18px #e4a94b55}
+section{padding:50px 15px;text-align:center}
+h2{font-size:clamp(2rem,6vw,3.5rem);font-weight:normal;color:#ffdf9d;margin:0 0 20px;text-shadow:0 0 15px #f0b85a44}
+.ornament{font-size:30px;color:#f2cb7b;letter-spacing:8px;margin:10px}
+.intro{font-size:1.15rem;line-height:1.8;max-width:650px;margin:20px auto;color:#ffe9d1}
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:30px}
+.event{border:1px solid #d9b66d;border-radius:18px;padding:28px 20px;background:linear-gradient(145deg,#671c39cc,#26091dcc);box-shadow:0 10px 30px #0005;position:relative}
+.event h3{font-size:1.8rem;color:#ffd98e;margin:10px 0}
+.event .day{font-size:1.2rem;color:#fff2d5;letter-spacing:1px}
+.event p{line-height:1.65}
+.countdown{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:25px auto}
+.timebox{min-width:72px;padding:14px 10px;border:1px solid #e6c276;border-radius:12px;background:#3b0b22aa}
+.timebox strong{display:block;font-size:2rem;color:#ffdf9d}.timebox span{font:11px Arial;letter-spacing:1px}
+.gallery{position:relative;margin:25px auto;max-width:750px}
+.slide{display:none}.slide.active{display:block;animation:fade .6s}
+.slide img{width:100%;max-height:75vh;object-fit:contain;border-radius:18px;border:1px solid #d9b66d;box-shadow:0 0 35px #e3b45b33;background:#190610}
+@keyframes fade{from{opacity:.4}to{opacity:1}}
+.controls{display:flex;align-items:center;justify-content:center;gap:18px;margin:14px}
+.arrow{border:1px solid #e9c778;color:#ffdfa0;background:#4c102a;border-radius:50%;width:42px;height:42px;font-size:22px;cursor:pointer}
+.dots{display:flex;gap:7px}.dot{width:8px;height:8px;border-radius:50%;background:#946078}.dot.on{background:#f4d28a}
+.mapbox{border:1px solid #d9b66d;border-radius:18px;padding:25px;background:#4b1129aa;max-width:650px;margin:20px auto}
+footer{text-align:center;padding:45px 10px;color:#f6d58a;letter-spacing:2px}
+.gamusa{width:min(240px,65vw);height:40px;margin:0 auto 20px;background:repeating-linear-gradient(90deg,#fff1d5 0 13px,#bd163b 13px 20px,#fff1d5 20px 27px);border:2px solid #e9c778;position:relative;transform:rotate(-3deg);box-shadow:0 0 20px #d9a14c44}
+.gamusa:after{content:"✦ ❖ ✦ ❖ ✦";position:absolute;inset:0;text-align:center;color:#a51a3b;font-size:19px;line-height:35px;letter-spacing:6px}
+.leaves{display:flex;justify-content:center;gap:7px;margin:20px auto}
+.leaf{width:42px;height:90px;background:linear-gradient(90deg,#236b35,#64a64c,#236b35);border-radius:100% 0 100% 0;transform:rotate(-28deg);border:1px solid #a6c86a}
+.leaf:nth-child(even){transform:rotate(28deg);height:75px}
+@media(max-width:480px){main{padding:10px}.hero:before{inset:5px}.hero{min-height:90vh}.eyebrow{letter-spacing:3px}}
+</style>
+</head>
+<body><main>
+<header class="hero"><div class="hero-inner">
+<div class="eyebrow">With love, laughter & a little Assamese magic</div>
+<div class="gamusa" aria-label="Decorative Assamese gamusa motif"></div>
+<h1>Sankov <span class="amp">&</span><br>Purabi</h1>
+<p>ARE GETTING MARRIED!</p>
+<div class="date-pill">18 & 20 JANUARY 2027</div>
+<p style="color:#ffe4ad">Two hearts • One beautiful beginning</p>
+<a class="btn" href="#celebration">Join Our Celebration ↓</a>
+</div></header>
+<section id="celebration"><div class="ornament">✦ ❖ ✦</div><h2>Our Wedding Celebration</h2>
+<p class="intro">With the blessings of our families and the people we love, we invite you to celebrate the beginning of our forever. Your presence will make our special days even more memorable.</p>
+<div class="leaves" aria-label="Decorative banana leaves"><span class="leaf"></span><span class="leaf"></span><span class="leaf"></span><span class="leaf"></span><span class="leaf"></span></div>
+<div class="events">
+<article class="event"><div class="ornament">❖</div><div class="day">MONDAY • 18 JANUARY 2027</div><h3>The Wedding</h3><p><strong>Sankov & Purabi</strong></p><p>Luit View Resort<br>Goalpara, Assam</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Luit+View+Resort+Goalpara+Assam">View Wedding Venue ↗</a></article>
+<article class="event"><div class="ornament">✧</div><div class="day">WEDNESDAY • 20 JANUARY 2027</div><h3>The Reception</h3><p><strong>Celebrate with us!</strong></p><p>Hotel Hashtag Inn<br>Opp. Sarusajai Stadium, Guwahati</p><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hotel+Hashtag+Inn+Opposite+Sarusajai+Stadium+Guwahati">View Reception Venue ↗</a></article>
+</div>
+</section>
+<section><div class="ornament">✦ ✦ ✦</div><h2>Counting Down to “I Do”</h2><p class="intro">Until we begin our forever…</p><div class="countdown" id="countdown"><div class="timebox"><strong>--</strong><span>DAYS</span></div><div class="timebox"><strong>--</strong><span>HOURS</span></div><div class="timebox"><strong>--</strong><span>MINUTES</span></div><div class="timebox"><strong>--</strong><span>SECONDS</span></div></div><p id="countmsg" style="color:#ffdf9d"></p></section>
+<section><div class="ornament">❖ ✧ ❖</div><h2>Our Little Love Story</h2><p class="intro">A few moments, a thousand memories, and a lifetime still waiting to unfold. Swipe through our favourite frames and share in the joy.</p>
+<div class="gallery" id="gallery">
+<div class="slide active"><img src="photos/photo1.jpg" alt="Sankov and Purabi together at a scenic stone monument"></div>
+<div class="slide"><img src="photos/photo2.jpg" alt="Couple sharing a playful moment in the meadow"></div>
+<div class="slide"><img src="photos/photo3.jpg" alt="Sankov and Purabi enjoying the scenic hills"></div>
+<div class="slide"><img src="photos/photo4.jpg" alt="Romantic portrait of the couple by their vehicle"></div>
+<div class="slide"><img src="photos/photo5.jpg" alt="Close romantic portrait by the lake"></div>
+<div class="slide"><img src="photos/photo6.jpg" alt="Couple embracing by the water"></div>
+<div class="slide"><img src="photos/photo7.jpg" alt="Couple holding hands in a golden meadow"></div>
+<div class="slide"><img src="photos/photo8.jpg" alt="Couple celebrating with sparklers at night"></div>
+</div><div class="controls"><button class="arrow" onclick="move(-1)" aria-label="Previous photo">‹</button><div class="dots" id="dots"></div><button class="arrow" onclick="move(1)" aria-label="Next photo">›</button></div><p style="color:#f5d6a0;font-size:13px">Tap the arrows or dots to browse • photos auto-advance</p></section>
+<section><div class="ornament">✦ ❖ ✦</div><h2>Save the Dates</h2><p class="intro">We can't wait to celebrate with you!<br>Come for the vows, stay for the joy, music, food and festivities.</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Luit+View+Resort+Goalpara+Assam" target="_blank" rel="noopener">Wedding Location</a><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Hotel+Hashtag+Inn+Opposite+Sarusajai+Stadium+Guwahati" target="_blank" rel="noopener">Reception Location</a></section>
+<footer><div class="gamusa"></div>WITH LOVE & JOY<br><span style="font-size:2rem;display:block;margin:18px">Sankov ♡ Purabi</span><small>18.01.2027 • 20.01.2027</small></footer>
+</main>
+<script>
+const target=new Date('2027-01-18T00:00:00+05:30').getTime();
+function tick(){let d=target-Date.now();let msg=document.getElementById('countmsg');if(d<=0){document.querySelectorAll('#countdown strong').forEach(x=>x.textContent='0');msg.textContent='The big day is here!';return}
+let vals=[Math.floor(d/86400000),Math.floor(d%86400000/3600000),Math.floor(d%3600000/60000),Math.floor(d%60000/1000)];
+document.querySelectorAll('#countdown strong').forEach((x,i)=>x.textContent=String(vals[i]).padStart(2,'0'))}
+tick();setInterval(tick,1000);
+let slides=[...document.querySelectorAll('.slide')],dots=document.getElementById('dots'),idx=0;
+slides.forEach((s,i)=>{let b=document.createElement('button');b.className='dot'+(i===0?' on':'');b.setAttribute('aria-label','Show photo '+(i+1));b.onclick=()=>show(i);dots.appendChild(b)});
+function show(n){idx=(n+slides.length)%slides.length;slides.forEach((s,i)=>s.classList.toggle('active',i===idx));[...dots.children].forEach((d,i)=>d.classList.toggle('on',i===idx))}
+function move(n){show(idx+n)}setInterval(()=>move(1),5000);
+</script></body></html>
